@@ -1,0 +1,13 @@
+PRODUCTS
+Лего,конструктор,500,10
+Ведмедик,м'яка іграшка,300,5
+Машинка,транспорт,200,15
+Барбі,кукла,250,20
+Система,пазл,400,5
+
+CUSTOMERS
+Іван,ivan@gmail.com
+Марія,maria@gmail.com
+Андрій,andriy@gmail.com
+Олена,olena@gmail.com
+Катерина,katya@gmail.com

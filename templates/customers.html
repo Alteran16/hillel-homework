@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+
+{% block title %}Клієнти — Магазин іграшок{% endblock %}
+
+{% block content %}
+    {% for customer in customers %}
+        <p>{{ customer["name"] }}
+          {{ customer["email"] }}
+          </p>
+    {% endfor %}
+{% endblock %}

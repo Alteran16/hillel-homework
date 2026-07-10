@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block title %}Товари — Магазин іграшок{% endblock %}
+
+{% block content %}
+    {% for product in products %}
+        <p>{{ product["name"] }}
+          {{ product["category"] }}
+          {{ product["price"] }}
+          {{ product["quantity"] }}
+          </p>
+    {% endfor %}
+{% endblock %}
+
