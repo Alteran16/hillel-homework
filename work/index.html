@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+
+{% block title %}Головна — Магазин іграшок{% endblock %}
+
+{% block content %}
+    <section class="hero">
+        <h2>Ласкаво просимо!</h2>
+        <p>Це невеликий магазин іграшок. Тут можна переглянути асортимент товарів і список наших клієнтів.</p>
+
+        <div class="stats">
+            <div class="stat-card">
+                <span class="stat-number">{{ products_count }}</span>
+                <span class="stat-label">товарів</span>
+            </div>
+            <div class="stat-card">
+                <span class="stat-number">{{ customers_count }}</span>
+                <span class="stat-label">клієнтів</span>
+            </div>
+        </div>
+
+        <p>
+            <a class="button" href="{{ url_for('products_list') }}">Переглянути товари</a>
+            <a class="button" href="{{ url_for('customers_list') }}">Переглянути клієнтів</a>
+        </p>
+    </section>
+{% endblock %}

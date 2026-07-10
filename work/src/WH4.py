@@ -53,7 +53,7 @@ def load_from_file(filename):
 
     return products, customers
 
-products, customers = load_from_file("shop_data.txt")
+products, customers = load_from_file("data/shop_data.txt")
 
 for product in products:
     print(f"Product: {product.name}, Category: {product.category}, Price: {product.price}, Quantity: {product.quantity}")

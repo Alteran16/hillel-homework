@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block title %}Товари — Магазин іграшок{% endblock %}
+
+{% block content %}
+    <h2>Список товарів</h2>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Назва</th>
+                <th>Категорія</th>
+                <th>Ціна, грн</th>
+                <th>Кількість</th>
+            </tr>
+        </thead>
+        <tbody>
+            {% for product in products %}
+            <tr>
+                <td><a href="{{ url_for('product_detail', name=product.name) }}">{{ product.name }}</a></td>
+                <td>{{ product.category }}</td>
+                <td>{{ product.price }}</td>
+                <td>{{ product.quantity }}</td>
+            </tr>
+            {% endfor %}
+        </tbody>
+    </table>
+{% endblock %}
